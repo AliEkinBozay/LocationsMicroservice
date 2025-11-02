@@ -1,0 +1,12 @@
+C:\Users\bozay\source\repos\LocationsMicroservices\LocationsMicroservices.ServiceDefaults\bin\Debug\net8.0\LocationsMicroservices.ServiceDefaults.deps.json
+C:\Users\bozay\source\repos\LocationsMicroservices\LocationsMicroservices.ServiceDefaults\bin\Debug\net8.0\LocationsMicroservices.ServiceDefaults.dll
+C:\Users\bozay\source\repos\LocationsMicroservices\LocationsMicroservices.ServiceDefaults\bin\Debug\net8.0\LocationsMicroservices.ServiceDefaults.pdb
+C:\Users\bozay\source\repos\LocationsMicroservices\LocationsMicroservices.ServiceDefaults\obj\Debug\net8.0\LocationsMicroservices.ServiceDefaults.csproj.AssemblyReference.cache
+C:\Users\bozay\source\repos\LocationsMicroservices\LocationsMicroservices.ServiceDefaults\obj\Debug\net8.0\LocationsMicroservices.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bozay\source\repos\LocationsMicroservices\LocationsMicroservices.ServiceDefaults\obj\Debug\net8.0\LocationsMicroservices.ServiceDefaults.AssemblyInfoInputs.cache
+C:\Users\bozay\source\repos\LocationsMicroservices\LocationsMicroservices.ServiceDefaults\obj\Debug\net8.0\LocationsMicroservices.ServiceDefaults.AssemblyInfo.cs
+C:\Users\bozay\source\repos\LocationsMicroservices\LocationsMicroservices.ServiceDefaults\obj\Debug\net8.0\LocationsMicroservices.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\Users\bozay\source\repos\LocationsMicroservices\LocationsMicroservices.ServiceDefaults\obj\Debug\net8.0\LocationsMicroservices.ServiceDefaults.dll
+C:\Users\bozay\source\repos\LocationsMicroservices\LocationsMicroservices.ServiceDefaults\obj\Debug\net8.0\refint\LocationsMicroservices.ServiceDefaults.dll
+C:\Users\bozay\source\repos\LocationsMicroservices\LocationsMicroservices.ServiceDefaults\obj\Debug\net8.0\LocationsMicroservices.ServiceDefaults.pdb
+C:\Users\bozay\source\repos\LocationsMicroservices\LocationsMicroservices.ServiceDefaults\obj\Debug\net8.0\ref\LocationsMicroservices.ServiceDefaults.dll

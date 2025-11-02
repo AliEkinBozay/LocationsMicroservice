@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bozay\\source\\repos\\LocationsMicroservices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B67E1E8-D576-9320-E1AD-A7C3C0D0882C}|Locations.API\\Locations.API.csproj|c:\\users\\bozay\\source\\repos\\locationsmicroservices\\locations.api\\controllers\\citiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B67E1E8-D576-9320-E1AD-A7C3C0D0882C}|Locations.API\\Locations.API.csproj|solutionrelative:locations.api\\controllers\\citiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B22D88A3-742E-1925-C5FA-100CF788425F}|Locaitons.APP\\Locations.APP.csproj|c:\\users\\bozay\\source\\repos\\locationsmicroservices\\locaitons.app\\locations.app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B22D88A3-742E-1925-C5FA-100CF788425F}|Locaitons.APP\\Locations.APP.csproj|solutionrelative:locaitons.app\\locations.app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B67E1E8-D576-9320-E1AD-A7C3C0D0882C}|Locations.API\\Locations.API.csproj|c:\\users\\bozay\\source\\repos\\locationsmicroservices\\locations.api\\locations.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0B67E1E8-D576-9320-E1AD-A7C3C0D0882C}|Locations.API\\Locations.API.csproj|solutionrelative:locations.api\\locations.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B22D88A3-742E-1925-C5FA-100CF788425F}|Locaitons.APP\\Locations.APP.csproj|c:\\users\\bozay\\source\\repos\\locationsmicroservices\\locaitons.app\\domain\\locationsdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B22D88A3-742E-1925-C5FA-100CF788425F}|Locaitons.APP\\Locations.APP.csproj|solutionrelative:locaitons.app\\domain\\locationsdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B22D88A3-742E-1925-C5FA-100CF788425F}|Locaitons.APP\\Locations.APP.csproj|c:\\users\\bozay\\source\\repos\\locationsmicroservices\\locaitons.app\\domain\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B22D88A3-742E-1925-C5FA-100CF788425F}|Locaitons.APP\\Locations.APP.csproj|solutionrelative:locaitons.app\\domain\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B22D88A3-742E-1925-C5FA-100CF788425F}|Locaitons.APP\\Locations.APP.csproj|c:\\users\\bozay\\source\\repos\\locationsmicroservices\\locaitons.app\\features\\cities\\citycreatehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B22D88A3-742E-1925-C5FA-100CF788425F}|Locaitons.APP\\Locations.APP.csproj|solutionrelative:locaitons.app\\features\\cities\\citycreatehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B22D88A3-742E-1925-C5FA-100CF788425F}|Locaitons.APP\\Locations.APP.csproj|c:\\users\\bozay\\source\\repos\\locationsmicroservices\\locaitons.app\\features\\cities\\cityupdatehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B22D88A3-742E-1925-C5FA-100CF788425F}|Locaitons.APP\\Locations.APP.csproj|solutionrelative:locaitons.app\\features\\cities\\cityupdatehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Locations.APP.csproj",
+              "DocumentMoniker": "C:\\Users\\bozay\\source\\repos\\LocationsMicroservices\\Locaitons.APP\\Locations.APP.csproj",
+              "RelativeDocumentMoniker": "Locaitons.APP\\Locations.APP.csproj",
+              "ToolTip": "C:\\Users\\bozay\\source\\repos\\LocationsMicroservices\\Locaitons.APP\\Locations.APP.csproj",
+              "RelativeToolTip": "Locaitons.APP\\Locations.APP.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T14:50:58.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Locations.API.csproj",
+              "DocumentMoniker": "C:\\Users\\bozay\\source\\repos\\LocationsMicroservices\\Locations.API\\Locations.API.csproj",
+              "RelativeDocumentMoniker": "Locations.API\\Locations.API.csproj",
+              "ToolTip": "C:\\Users\\bozay\\source\\repos\\LocationsMicroservices\\Locations.API\\Locations.API.csproj",
+              "RelativeToolTip": "Locations.API\\Locations.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T14:50:57.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CitiesController.cs",
+              "DocumentMoniker": "C:\\Users\\bozay\\source\\repos\\LocationsMicroservices\\Locations.API\\Controllers\\CitiesController.cs",
+              "RelativeDocumentMoniker": "Locations.API\\Controllers\\CitiesController.cs",
+              "ToolTip": "C:\\Users\\bozay\\source\\repos\\LocationsMicroservices\\Locations.API\\Controllers\\CitiesController.cs",
+              "RelativeToolTip": "Locations.API\\Controllers\\CitiesController.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAcwB4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:47:05.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "City.cs",
+              "DocumentMoniker": "C:\\Users\\bozay\\source\\repos\\LocationsMicroservices\\Locaitons.APP\\Domain\\City.cs",
+              "RelativeDocumentMoniker": "Locaitons.APP\\Domain\\City.cs",
+              "ToolTip": "C:\\Users\\bozay\\source\\repos\\LocationsMicroservices\\Locaitons.APP\\Domain\\City.cs",
+              "RelativeToolTip": "Locaitons.APP\\Domain\\City.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:46:57.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CityCreateHandler.cs",
+              "DocumentMoniker": "C:\\Users\\bozay\\source\\repos\\LocationsMicroservices\\Locaitons.APP\\Features\\Cities\\CityCreateHandler.cs",
+              "RelativeDocumentMoniker": "Locaitons.APP\\Features\\Cities\\CityCreateHandler.cs",
+              "ToolTip": "C:\\Users\\bozay\\source\\repos\\LocationsMicroservices\\Locaitons.APP\\Features\\Cities\\CityCreateHandler.cs",
+              "RelativeToolTip": "Locaitons.APP\\Features\\Cities\\CityCreateHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:30:25.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LocationsDb.cs",
+              "DocumentMoniker": "C:\\Users\\bozay\\source\\repos\\LocationsMicroservices\\Locaitons.APP\\Domain\\LocationsDb.cs",
+              "RelativeDocumentMoniker": "Locaitons.APP\\Domain\\LocationsDb.cs",
+              "ToolTip": "C:\\Users\\bozay\\source\\repos\\LocationsMicroservices\\Locaitons.APP\\Domain\\LocationsDb.cs",
+              "RelativeToolTip": "Locaitons.APP\\Domain\\LocationsDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:23:39.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CityUpdateHandler.cs",
+              "DocumentMoniker": "C:\\Users\\bozay\\source\\repos\\LocationsMicroservices\\Locaitons.APP\\Features\\Cities\\CityUpdateHandler.cs",
+              "RelativeDocumentMoniker": "Locaitons.APP\\Features\\Cities\\CityUpdateHandler.cs",
+              "ToolTip": "C:\\Users\\bozay\\source\\repos\\LocationsMicroservices\\Locaitons.APP\\Features\\Cities\\CityUpdateHandler.cs",
+              "RelativeToolTip": "Locaitons.APP\\Features\\Cities\\CityUpdateHandler.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAcwBYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:26:43.018Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\Users\bozay\source\repos\LocationsMicroservices\Locaitons.APP\obj\Debug\net8.0\Locations.APP.csproj.AssemblyReference.cache
+C:\Users\bozay\source\repos\LocationsMicroservices\Locaitons.APP\obj\Debug\net8.0\Locations.APP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bozay\source\repos\LocationsMicroservices\Locaitons.APP\obj\Debug\net8.0\Locations.APP.AssemblyInfoInputs.cache
+C:\Users\bozay\source\repos\LocationsMicroservices\Locaitons.APP\obj\Debug\net8.0\Locations.APP.AssemblyInfo.cs
+C:\Users\bozay\source\repos\LocationsMicroservices\Locaitons.APP\obj\Debug\net8.0\Locations.APP.csproj.CoreCompileInputs.cache
+C:\Users\bozay\source\repos\LocationsMicroservices\Locaitons.APP\bin\Debug\net8.0\Locations.APP.deps.json
+C:\Users\bozay\source\repos\LocationsMicroservices\Locaitons.APP\bin\Debug\net8.0\Locations.APP.dll
+C:\Users\bozay\source\repos\LocationsMicroservices\Locaitons.APP\bin\Debug\net8.0\Locations.APP.pdb
+C:\Users\bozay\source\repos\LocationsMicroservices\Locaitons.APP\bin\Debug\net8.0\CORE.dll
+C:\Users\bozay\source\repos\LocationsMicroservices\Locaitons.APP\bin\Debug\net8.0\CORE.pdb
+C:\Users\bozay\source\repos\LocationsMicroservices\Locaitons.APP\obj\Debug\net8.0\Location.34AC5302.Up2Date
+C:\Users\bozay\source\repos\LocationsMicroservices\Locaitons.APP\obj\Debug\net8.0\Locations.APP.dll
+C:\Users\bozay\source\repos\LocationsMicroservices\Locaitons.APP\obj\Debug\net8.0\refint\Locations.APP.dll
+C:\Users\bozay\source\repos\LocationsMicroservices\Locaitons.APP\obj\Debug\net8.0\Locations.APP.pdb
+C:\Users\bozay\source\repos\LocationsMicroservices\Locaitons.APP\obj\Debug\net8.0\ref\Locations.APP.dll
